@@ -16,6 +16,10 @@
             arch: loongarch64
           - release: "11.4"
             arch: armv7
+          - release: "11.4"
+            arch: powerpc
+          - release: "11.4"
+            arch: alpha
           - release: "11.4-gcc"
             arch: aarch64
           - release: "11.4-gcc"
@@ -34,6 +38,10 @@
             arch: loongarch64
           - release: "11.4-gcc"
             arch: armv7
+          - release: "11.4-gcc"
+            arch: powerpc
+          - release: "11.4-gcc"
+            arch: alpha
           - release: "11.4-gcc-14"
             arch: aarch64
           - release: "11.4-gcc-14"
@@ -52,6 +60,10 @@
             arch: loongarch64
           - release: "11.4-gcc-14"
             arch: armv7
+          - release: "11.4-gcc-14"
+            arch: powerpc
+          - release: "11.4-gcc-14"
+            arch: alpha
           - release: "11.4-clang-19"
             arch: aarch64
           - release: "11.4-clang-19"
@@ -70,3 +82,7 @@
             arch: loongarch64
           - release: "11.4-clang-19"
             arch: armv7
+          - release: "11.4-clang-19"
+            arch: powerpc
+          - release: "11.4-clang-19"
+            arch: alpha
