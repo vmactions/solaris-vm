@@ -1,6 +1,6 @@
 {
   "name": "vmactions-Solaris",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "GitHub actions for Solaris",
   "type": "module",
   "main": "index.js",
