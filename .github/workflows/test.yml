@@ -190,7 +190,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -427,7 +427,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -727,7 +727,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -866,7 +866,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', 'tar') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -933,7 +933,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}', '9p') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -1108,7 +1108,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1229,7 +1229,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Solaris
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1311,7 +1311,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in Solaris
       continue-on-error: true
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1403,7 +1403,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Solaris
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1451,7 +1451,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1586,7 +1586,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -1655,7 +1655,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -1742,7 +1742,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -1810,7 +1810,7 @@ jobs:
     - name: Test in Solaris
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[],"powerpc":[],"alpha":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         mem: 4096
         debug: true
@@ -1891,7 +1891,7 @@ jobs:
     - name: Test in Solaris
       id: testerr
       continue-on-error: true
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1937,7 +1937,7 @@ jobs:
     - name: Test in Solaris
       id: testpass
       continue-on-error: true
-      uses: vmactions/solaris-vm@1d2935bf8dcf634e94b41e5a0fcebf71a00813bc
+      uses: vmactions/solaris-vm@622aaa40ef16cf3354f6ab5f729dab0e27b7f30e
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
